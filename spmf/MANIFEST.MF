@@ -1,0 +1,2 @@
+Manifest-Version: 1.0
+Main-Class: ca.pfv.spmf.algorithms.frequentpatterns.HUIM_ACO.MainTestHUIMACO

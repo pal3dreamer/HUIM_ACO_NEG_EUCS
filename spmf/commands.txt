@@ -1,0 +1,8 @@
+java -cp "bin" ca.pfv.spmf.algorithms.frequentpatterns.huimaf.MainTestHUIM_AF /home/user/Downloads/datasets/mushroom_negative.txt output.txt 50000
+
+
+java -cp "bin" ca.pfv.spmf.test.MainTestHUIM_SA /home/user/Downloads/datasets/mushroom_negative.txt output_sa.txt 200000
+
+java -cp "bin" ca.pfv.spmf.test.MainTestHUIM_HC /home/user/Downloads/datasets/mushroom_negative.txt output_hc.txt 60000
+
+java -cp "bin" ca.pfv.spmf.test.MainTestHUIM_SetPSO /home/user/Downloads/datasets/mushroom_negative.txt output_spso.txt 50000
